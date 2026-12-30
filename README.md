@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0496-next-greater-element-i](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0503-next-greater-element-ii) |
+| [0646-maximum-length-of-pair-chain](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0646-maximum-length-of-pair-chain) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0912-sort-an-array](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0912-sort-an-array) |
 ## Divide and Conquer
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0242-valid-anagram) |
+| [0646-maximum-length-of-pair-chain](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0646-maximum-length-of-pair-chain) |
 | [0912-sort-an-array](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0087-scramble-string](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0087-scramble-string) |
 | [0115-distinct-subsequences](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0646-maximum-length-of-pair-chain](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0646-maximum-length-of-pair-chain) |
 ## Combinatorics
 |  |
 | ------- |
@@ -212,4 +215,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0076-minimum-window-substring) |
+## Greedy
+|  |
+| ------- |
+| [0646-maximum-length-of-pair-chain](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0646-maximum-length-of-pair-chain) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0646-maximum-length-of-pair-chain](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0646-maximum-length-of-pair-chain) |
 <!---LeetCode Topics End-->
