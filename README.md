@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0054-spiral-matrix) |
 | [0084-largest-rectangle-in-histogram](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0322-coin-change](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0322-coin-change) |
 | [0496-next-greater-element-i](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0503-next-greater-element-ii) |
 | [0646-maximum-length-of-pair-chain](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0646-maximum-length-of-pair-chain) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0087-scramble-string](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0087-scramble-string) |
 | [0115-distinct-subsequences](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0322-coin-change](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0322-coin-change) |
 | [0646-maximum-length-of-pair-chain](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0646-maximum-length-of-pair-chain) |
 ## Combinatorics
 |  |
@@ -223,4 +225,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0646-maximum-length-of-pair-chain) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/harshitsharmadelhi18-hue/LEETCODE-QUESTIONS/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
